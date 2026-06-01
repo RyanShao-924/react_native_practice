@@ -1,11 +1,10 @@
 # React Native Practice
 
-This is a study roadmap for learning React Native with Expo and TypeScript.
+This repository contains a bilingual Obsidian learning roadmap for React Native with Expo and TypeScript.
 
-The guide is organized as a 12-chapter roadmap, covering environment setup, core components, styling, state management, navigation, remote data, local storage, device capabilities, authentication, animation, debugging, testing, performance, and release preparation.
+## Language Folders
 
-Start here:
+- [[中文/React Native 学习攻略|中文]]
+- [[English/React Native Learning Guide|English]]
 
-- [[React Native 学习攻略]]
-- [[00 总览/05 主线作品路线]]
-- [[01 主线章节/01 Chapter 01 新手村 - 跑起来]]
+The Chinese folder keeps the original notes. The English folder contains translated notes with matching structure and internal links.
